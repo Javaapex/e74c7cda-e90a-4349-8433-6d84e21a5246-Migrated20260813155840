@@ -1,0 +1,117 @@
+{
+  "applicationType": "JSP_UI",
+  "frameworkSignals": {
+    "springBoot": false,
+    "restController": false,
+    "mvcController": false,
+    "uiFramework": "JSP",
+    "hasUi": true,
+    "legacyEnterprise": true,
+    "openApiSpec": null,
+    "springBootPackage": ""
+  },
+  "recommendedFunctionalTools": [
+    "PLAYWRIGHT",
+    "SELENIUM"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/dashboard",
+      "source_file": "DashboardServlet.java",
+      "controller": "DashboardServlet",
+      "route_type": "servlet"
+    },
+    {
+      "method": "GET",
+      "path": "/employees",
+      "source_file": "EmployeeServlet.java",
+      "controller": "EmployeeServlet",
+      "route_type": "servlet"
+    },
+    {
+      "method": "POST",
+      "path": "/employees",
+      "source_file": "EmployeeServlet.java",
+      "controller": "EmployeeServlet",
+      "route_type": "servlet"
+    },
+    {
+      "method": "POST",
+      "path": "/login",
+      "source_file": "LoginServlet.java",
+      "controller": "LoginServlet",
+      "route_type": "servlet"
+    },
+    {
+      "method": "GET",
+      "path": "/logout",
+      "source_file": "LogoutServlet.java",
+      "controller": "LogoutServlet",
+      "route_type": "servlet"
+    }
+  ],
+  "uiRoutes": [
+    {
+      "route": "/add-employee.jsp",
+      "source_file": "add-employee.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/dashboard.jsp",
+      "source_file": "dashboard.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/departments.jsp",
+      "source_file": "departments.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/edit-employee.jsp",
+      "source_file": "edit-employee.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/employees.jsp",
+      "source_file": "employees.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/help.jsp",
+      "source_file": "help.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/index.jsp",
+      "source_file": "index.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/login.jsp",
+      "source_file": "login.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/profile.jsp",
+      "source_file": "profile.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/reports.jsp",
+      "source_file": "reports.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/settings.jsp",
+      "source_file": "settings.jsp",
+      "page_type": "jsp"
+    }
+  ],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 63352,
+    "baseUrl": "http://127.0.0.1:63352"
+  }
+}

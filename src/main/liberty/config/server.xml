@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<server description="Employee Management JSP Server">
+    <featureManager>
+        <feature>webProfile-8.0</feature>
+        <feature>jsp-2.3</feature>
+    </featureManager>
+
+    <variable name="http.port" defaultValue="9080"/>
+    <variable name="https.port" defaultValue="9443"/>
+
+    <httpEndpoint id="defaultHttpEndpoint"
+                  host="*"
+                  httpPort="${http.port}"
+                  httpsPort="${https.port}"/>
+
+    <webApplication id="employee-management"
+                    location="employee-management.war"
+                    contextRoot="/employee-management"/>
+</server>

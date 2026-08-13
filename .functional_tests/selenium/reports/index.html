@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Selenium Test Report — Build Failure</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 0; padding: 20px; background: #f8fafc; }
+  .header { background: #ef4444; color: white; padding: 20px 30px; border-radius: 12px; margin-bottom: 20px; }
+  .header h1 { margin: 0 0 8px 0; font-size: 24px; }
+  .header p { margin: 4px 0; opacity: 0.95; }
+  .cause { background: white; border-radius: 8px; padding: 16px 20px; margin: 16px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  .cause h3 { margin: 0 0 8px 0; color: #1e293b; }
+  .cause p { margin: 0; color: #475569; line-height: 1.6; }
+  pre { background: #1e293b; color: #e2e8f0; padding: 20px; border-radius: 8px; overflow-x: auto; font-size: 13px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; }
+  .note { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 12px 16px; margin: 16px 0; color: #1e40af; font-size: 13px; }
+</style></head><body>
+<div class="header">
+  <h1>❌ Selenium Test Report — Build Failure</h1>
+  <p>The Selenium tests could not be executed.</p>
+</div>
+<div class="cause">
+  <h3>Root Cause</h3>
+  <p>Maven build failed before tests could execute. See the build output for details.</p>
+</div>
+
+<div class="note">
+  💡 <strong>Note:</strong> The application server used during functional testing is only
+  available while the migration is running. The server port shown in logs is not accessible
+  after migration completes.
+</div>
+<h3>Build Output (last 60 lines)</h3>
+<pre>[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----&lt; com.javaapex.functional:javaapex-selenium-functional-tests &gt;-----
+[INFO] Building javaapex-selenium-functional-tests 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ javaapex-selenium-functional-tests ---
+[INFO] skip non existing resourceDirectory C:\migrations\workspace_restores\d0878c09-1b93-4683-882d-fd9837a25dff\tests-20260813-103018-b2a5287c\.functional_tests\selenium\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ javaapex-selenium-functional-tests ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ javaapex-selenium-functional-tests ---
+[INFO] skip non existing resourceDirectory C:\migrations\workspace_restores\d0878c09-1b93-4683-882d-fd9837a25dff\tests-20260813-103018-b2a5287c\.functional_tests\selenium\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ javaapex-selenium-functional-tests ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug target 17] to target\test-classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.779 s
+[INFO] Finished at: 2026-08-13T16:03:07+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:testCompile (default-testCompile) on project javaapex-selenium-functional-tests: Fatal error compiling: error: invalid target release: 17 -&gt; [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException</pre>
+</body></html>
